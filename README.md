@@ -44,13 +44,26 @@ Powiadomienia push: informacje o statusie zamówienia i promocjach.
 
 ## Baza danych
 ###### Diagram ERD
+![image](https://github.com/user-attachments/assets/1c4021cc-0fc8-46b2-9094-48c6c62e00f8)
+
 
 ###### Opis bazy danych
-
+Opis tabel i ich relacji:
+users: Przechowuje informacje o użytkownikach aplikacji (klientach).
+restaurants: Zawiera dane o restauracjach (nazwa, adres, typ kuchni, godziny otwarcia itp.).
+menu_items: Przechowuje informacje o pozycjach w menu każdej restauracji.
+orders: Rejestruje zamówienia składane przez użytkowników, w tym restaurację, kwotę, status i adres dostawy.
+order_items: Przechowuje szczegóły zamówionych pozycji, łączy zamówienie z poszczególnymi daniami.
+delivery_persons: Przechowuje informacje o dostawcach (dane kontaktowe, status).
+reviews: Zawiera oceny i recenzje wystawiane przez użytkowników dla restauracji i dostawców.
+Relacje:
+Jeden użytkownik (user) może złożyć wiele zamówień (orders).
+Zamówienie (order) jest związane z jedną restauracją (restaurant).
+Jedno zamówienie może zawierać wiele pozycji (order_items), z których każda jest powiązana z jedną pozycją menu (menu_item).
+Każda pozycja menu należy do jednej restauracji (restaurant).
+Użytkownicy mogą wystawiać recenzje (reviews) dla restauracji i dostawców.
+Dostawcy (delivery_persons) mają przypisane recenzje, które wystawiają użytkownicy.
 ## Wykorzystane uprawnienia aplikacji do:
-- Kontaktów,
-- Dostęp do plików,
 - Lokalizacji,
-...
 
 ## Dane potrzebne do konfiguracji podczas pierwszego uruchomienia (jeśli wymagane)
