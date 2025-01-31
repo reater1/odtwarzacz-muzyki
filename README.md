@@ -20,7 +20,7 @@ Ekran główny
 Przejście pomiędzy ekranem głównym a odtwarzaczem
 ![image](https://github.com/user-attachments/assets/db92134e-2e3d-45e7-b9eb-3a94fed21560)
 Widok odtwarzacza w pionie
-![image](https://github.com/user-attachments/assets/fc1f451b-35c1-47fe-893a-200ba3f03205)
+![3bf6cb1e-30f3-4de3-b04b-19d057f5a787](https://github.com/user-attachments/assets/07643636-c7bd-4f31-9339-5a03cf93642a)
 Widok odtwarzacza w poziomie
 ![image](https://github.com/user-attachments/assets/cdb88a0c-a265-4423-a2f5-6c73734d403e)
 
