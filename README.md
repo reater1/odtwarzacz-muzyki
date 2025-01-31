@@ -31,9 +31,7 @@ Widok odtwarzacza w pionie
 ![3bf6cb1e-30f3-4de3-b04b-19d057f5a787](https://github.com/user-attachments/assets/07643636-c7bd-4f31-9339-5a03cf93642a)
 
 Widok odtwarzacza w poziomie
-
-![image](https://github.com/user-attachments/assets/cdb88a0c-a265-4423-a2f5-6c73734d403e)
-
+![widok](https://github.com/user-attachments/assets/9ed98da5-9fdf-4a8f-b70c-e634e3cdc05b)
 
 
 ## Wykorzystane uprawnienia aplikacji do:
