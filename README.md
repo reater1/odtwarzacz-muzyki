@@ -1,13 +1,13 @@
 Programowanie urządzeń mobilnych laboratorium L_X_ 
 
-# Dokumentacja projetu: ** TuneFlow**
+# Dokumentacja projetu: ** MusicPlayer **
 
 ## Zespoł projetowy:
 Kacper Fluda
 Piotr Fuhrman
 
 ## Opis projektu
-Aplikacja „TuneFlow” to prosty i intuicyjny odtwarzacz muzyczny, umożliwiający użytkownikom odtwarzanie utworów zapisanych lokalnie na urządzeniu. Użytkownicy mogą przeglądać swoją bibliotekę. Aplikacja obsługuje popularne formaty audio i oferuje podstawowe funkcje, takie jak przewijanie utworów oraz sterowanie odtwarzaniem.
+Aplikacja „MusicPlayer” to prosty i intuicyjny odtwarzacz muzyczny, umożliwiający użytkownikom odtwarzanie utworów zapisanych lokalnie na urządzeniu. Użytkownicy mogą przeglądać swoją bibliotekę. Aplikacja obsługuje popularne formaty audio i oferuje podstawowe funkcje, takie jak przewijanie utworów oraz sterowanie odtwarzaniem.
 ## Zakres projektu opis funkcjonalności:
 Odtwarzanie muzyki – wybór utworów z biblioteki i sterowanie odtwarzaniem, przewijanie piosenek.
 
